@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SimpleEmployeeManager.Console/SimpleEmployeeManager.Console.csproj" />
+  <Project Path="SimpleEmployeeManager.Core/SimpleEmployeeManager.Core.csproj" />
+</Solution>
